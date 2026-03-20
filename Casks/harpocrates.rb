@@ -3,33 +3,36 @@ cask "harpocrates" do
   name "harpocrates"
   desc "Harpocrates is a lightweight, versatile CLI tool designed to securely fetch, format, and inject secrets from HashiCorp Vault"
   homepage ""
-  version "2.12.0"
+  version "2.12.1"
 
   livecheck do
     skip "Auto-generated on release."
   end
 
   binary "harpocrates"
+  bash_completion "completions/harpocrates.bash"
+  zsh_completion "completions/harpocrates.zsh"
+  fish_completion "completions/harpocrates.fish"
 
   on_macos do
     on_intel do
       url "https://github.com/BESTSELLER/harpocrates/releases/download/#{version}/harpocrates_Darwin_x86_64.tar.gz"
-      sha256 "98b7def2a6d3901067f4256cacd247062d035b8f910d895364a8b9976d22cce8"
+      sha256 "1e6fdf8c942421346c035e139049fb1c15e6e59194d4621682870a5386a72415"
     end
     on_arm do
       url "https://github.com/BESTSELLER/harpocrates/releases/download/#{version}/harpocrates_Darwin_arm64.tar.gz"
-      sha256 "93e240b3e4aec0bc629bdf42ff459ff0c61d1d0d3204b36142c309d4eaa30593"
+      sha256 "c2f459fb875964ae3a73a35bbb61d7912b676d92719c1bac59d9a6587cffdd1a"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/BESTSELLER/harpocrates/releases/download/#{version}/harpocrates_Linux_x86_64.tar.gz"
-      sha256 "1d992f6fec74acfb61182a055222211e38c3e216b23f5c85da99d48f1dce3072"
+      sha256 "d4647f91b5b51d93d54254c3aa323c1e600ffe402049a34d23c2939f83b4385c"
     end
     on_arm do
       url "https://github.com/BESTSELLER/harpocrates/releases/download/#{version}/harpocrates_Linux_arm64.tar.gz"
-      sha256 "c5d67551f01fcd38d8c4e0124dc185128b205f1b38a3758a600503ec71984d9c"
+      sha256 "a3c059cd641ebed6c4d97ed7aed9d8d0bb7ed960ac420ee6930132d565ff0920"
     end
   end
 
