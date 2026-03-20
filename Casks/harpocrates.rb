@@ -17,22 +17,22 @@ cask "harpocrates" do
   on_macos do
     on_intel do
       url "https://github.com/BESTSELLER/harpocrates/releases/download/#{version}/harpocrates_Darwin_x86_64.tar.gz"
-      sha256 "1e6fdf8c942421346c035e139049fb1c15e6e59194d4621682870a5386a72415"
+      sha256 "9b13fb9e4c68ee792168ac45cc8b5862ec826feda38f8d7b05c505a3f67bad89"
     end
     on_arm do
       url "https://github.com/BESTSELLER/harpocrates/releases/download/#{version}/harpocrates_Darwin_arm64.tar.gz"
-      sha256 "c2f459fb875964ae3a73a35bbb61d7912b676d92719c1bac59d9a6587cffdd1a"
+      sha256 "338f57aa042596e97e4be72731ee595b052c58d842b15dbba700c5739251488b"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/BESTSELLER/harpocrates/releases/download/#{version}/harpocrates_Linux_x86_64.tar.gz"
-      sha256 "d4647f91b5b51d93d54254c3aa323c1e600ffe402049a34d23c2939f83b4385c"
+      sha256 "fe3ed549aca3fa7536ae9cbba78041d552f5630e2c9fb303bb0dc2351beafcfe"
     end
     on_arm do
       url "https://github.com/BESTSELLER/harpocrates/releases/download/#{version}/harpocrates_Linux_arm64.tar.gz"
-      sha256 "a3c059cd641ebed6c4d97ed7aed9d8d0bb7ed960ac420ee6930132d565ff0920"
+      sha256 "6684e6e73848f4ce8c54e530005a2033972754d913e59f97a4766c440e369cec"
     end
   end
 
